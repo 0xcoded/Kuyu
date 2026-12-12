@@ -17,6 +17,7 @@ public class PlaverMovement : MonoBehaviour{
 
     void Update()
     {
+        CheckFlip();
         updateGroundedStatus();
     }
 
@@ -32,6 +33,25 @@ public class PlaverMovement : MonoBehaviour{
             rigidBodyPlayer.linearVelocity = new Vector2(rigidBodyPlayer.linearVelocity.x, jumpForce);
         }
     }
+
+    void CheckFlip()
+    {
+        if (xMovement == 0)
+        {
+            return;
+        }
+
+        bool movingRight = xMovement > 0;
+        bool facingRight = transform.localScale.x > 0;
+
+        if (movingRight != facingRight)
+        {
+            Vector3 newScale = transform.localScale;
+            newScale.x *= -1;
+            transform.localScale = newScale;
+        }
+    }
+
 
     private void FixedUpdate()
     {

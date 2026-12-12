@@ -130,15 +130,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_0
+      name: run_char1_01
       rect:
         serializedVersion: 2
-        x: 0
+        x: 1
         y: 0
-        width: 14
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,15 +152,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_1
+      name: run_char1_02
       rect:
         serializedVersion: 2
-        x: 15
-        y: 1
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 16
+        y: 2
+        width: 13
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,15 +174,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_2
+      name: run_char1_03
       rect:
         serializedVersion: 2
-        x: 31
+        x: 32
         y: 0
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 13
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,15 +196,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_3
+      name: run_char1_04
       rect:
         serializedVersion: 2
-        x: 48
+        x: 49
         y: 0
-        width: 14
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,15 +218,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_4
+      name: run_char1_05
       rect:
         serializedVersion: 2
-        x: 64
-        y: 1
-        width: 14
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 65
+        y: 2
+        width: 12
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,15 +240,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: herochar_run_anim_strip_6_5
+      name: run_char1_06
       rect:
         serializedVersion: 2
-        x: 80
+        x: 81
         y: 0
-        width: 14
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,7 +265,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: bd7e1cc1bcf243646b50e6e5997c15d4
     internalID: 0
     vertices: []
     indices: 
@@ -273,14 +273,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      herochar_run_anim_strip_6_0: 6437179941532001659
-      herochar_run_anim_strip_6_1: 3126909867932212084
-      herochar_run_anim_strip_6_2: -3511625887401256746
-      herochar_run_anim_strip_6_3: 1596840847249511659
-      herochar_run_anim_strip_6_4: 3658145948980746806
-      herochar_run_anim_strip_6_5: -2635094925704172291
+      run_char1_01: 6437179941532001659
+      run_char1_02: 3126909867932212084
+      run_char1_03: -3511625887401256746
+      run_char1_04: 1596840847249511659
+      run_char1_05: 3658145948980746806
+      run_char1_06: -2635094925704172291
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
